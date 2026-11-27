@@ -2,17 +2,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Professional Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dipali Parasharam Girhe | Web Developer</title>
+
+<meta name="description" content="Portfolio of Dipali Parasharam Girhe, aspiring Web Developer skilled in Python, Java, HTML, CSS and JavaScript.">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  line-height: 1.7;
+}
+
+header {
+  background: #111827;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #38bdf8;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 70px 10%;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 15px 0;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  color: #cbd5e1;
+  max-width: 650px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px 10px 0 0;
+  padding: 12px 24px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.btn:hover {
+  background: #0369a1;
+}
+
+section {
+  padding: 65px 10%;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+section p {
+  color: #cbd5e1;
+}
+
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #cbd5e1;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111827;
+  color: #94a3b8;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 5px;
+  }
+
+  .hero {
+    min-height: 70vh;
+  }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-  <h1>YOUR NAME</h1>
-  <p>Professional Web Developer</p>
+  <div class="logo">DIPALI.DEV</div>
+
   <nav>
+    <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
@@ -20,48 +163,176 @@
   </nav>
 </header>
 
-<section id="about">
-  <h2>About Me</h2>
+<section class="hero" id="home">
+
+  <p>Hello, Welcome to My Portfolio</p>
+
+  <h1>I'm <span>Dipali Parasharam Girhe</span></h1>
+
+  <h2>Python & Web Developer</h2>
+
   <p>
-    I am a passionate Web Developer with knowledge of
-    HTML, CSS, JavaScript and responsive web design.
-    I am looking for career opportunities in Saudi Arabia.
+    Aspiring Web Developer with knowledge of
+    Python, Java, C, C++, HTML, CSS and JavaScript.
+    Passionate about learning new technologies
+    and building creative web applications.
   </p>
+
+  <p>📍 India | Open to opportunities in Saudi Arabia (KSA)</p>
+
+  <a href="#projects" class="btn">View My Projects</a>
+
+  <a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about">
+
+  <h2>About Me</h2>
+
+  <p>
+    I am Dipali Parasharam Girhe, an aspiring
+    Web Developer with internship experience
+    and a strong interest in software development.
+
+    I have learned programming languages including
+    C, C++, Java and Python, along with web technologies
+    such as HTML, CSS and JavaScript.
+
+    I am continuously improving my technical skills
+    and looking for opportunities to grow professionally.
+  </p>
+
 </section>
 
 <section id="skills">
-  <h2>My Skills</h2>
+
+  <h2>Technical Skills</h2>
+
   <div class="skills">
-    <span>HTML5</span>
-    <span>CSS3</span>
-    <span>JavaScript</span>
-    <span>Responsive Design</span>
-    <span>GitHub</span>
+
+    <div class="card">
+      <h3>Programming</h3>
+      <p>C, C++, Java, Python</p>
+    </div>
+
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>HTML5, CSS3, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>Framework</h3>
+      <p>Django - Basic Learning</p>
+    </div>
+
+    <div class="card">
+      <h3>Tools</h3>
+      <p>GitHub, VS Code</p>
+    </div>
+
   </div>
+
 </section>
 
 <section id="projects">
+
   <h2>My Projects</h2>
-  <div class="project">
-    <h3>Portfolio Website</h3>
-    <p>Personal responsive portfolio website.</p>
+
+  <div class="projects">
+
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        A responsive personal portfolio website
+        developed using HTML and CSS.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Web Development Project</h3>
+      <p>
+        Add your actual web development
+        project details here.
+      </p>
+    </div>
+
   </div>
-  <div class="project">
-    <h3>Landing Page</h3>
-    <p>Modern business landing page design.</p>
+
+</section>
+
+<section id="experience">
+
+  <h2>Internship Experience</h2>
+
+  <div class="card">
+    <h3>Internship Experience</h3>
+    <p>
+      Gained practical exposure to software
+      development and technical concepts
+      during internship training.
+    </p>
+    <p>
+      Add your company name, duration and
+      actual responsibilities here.
+    </p>
   </div>
+
+</section>
+
+<section id="education">
+
+  <h2>Education</h2>
+
+  <div class="card">
+    <h3>Educational Background</h3>
+    <p>
+      Add your qualification, college name
+      and passing year here.
+    </p>
+  </div>
+
 </section>
 
 <section id="contact">
+
   <h2>Contact Me</h2>
-  <p>Email: your@email.com</p>
-  <p>Location: India | Open to Saudi Arabia</p>
-  <p>GitHub: github.com/yourusername</p>
+
+  <div class="card">
+    <p>Name: Dipali Parasharam Girhe</p>
+
+    <p>Email: YOUR_EMAIL_HERE</p>
+
+    <p>Location: India</p>
+
+    <p>Preferred Work Location: Saudi Arabia (KSA)</p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/dipaliparasharamgirhe"
+      target="_blank" style="color:#38bdf8;">
+      Visit My GitHub
+      </a>
+    </p>
+
+  </div>
+
 </section>
 
 <footer>
-  <p>© 2026 YOUR NAME | Professional Portfolio</p>
+  <p>
+    © <span id="year"></span>
+    Dipali Parasharam Girhe | Web Developer
+  </p>
 </footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
 
 </body>
 </html>
+
+
+  
